@@ -1,0 +1,2 @@
+The java.io package doesn't actually address all types of input and output.
+Those types of input are covered elsewhere, for instance by the JFC classes in the Swing project, or the [Servlet](https://jenkov.com/java-servlets/index.html) and HTTP packages in the Java Enterprise Edition.
