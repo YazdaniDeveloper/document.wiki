@@ -14,3 +14,12 @@
 * * OutputStream output = new FileOutputStream("c:\\data\\output-text.txt", true); //append
 
 * * OutputStream output = new FileOutputStream("c:\\data\\output-text.txt", false); //overwrite
+
+* write
+
+* *
+   OutputStream outputStream = new FileOutputStream("c:\\data\\output-text.txt");
+
+   byte bytes =  new byte[]{1,2,3,4,5};
+
+   outputStream.write(bytes);
