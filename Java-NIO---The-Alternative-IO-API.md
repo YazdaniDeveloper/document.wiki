@@ -1,0 +1,1 @@
+ # Non-blocking IO can in some situations give a big performance boost over blocking IO. 
